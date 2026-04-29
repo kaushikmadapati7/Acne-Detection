@@ -1,0 +1,15 @@
+python-dotenv
+roboflow
+torch
+torchvision
+pycocotools
+rfdetr 
+"rfdetr[train,loggers]"
+ultralytics
+supervision
+scikit-learn
+numpy
+opencv-python
+matplotlib
+Pillow
+kaggle
